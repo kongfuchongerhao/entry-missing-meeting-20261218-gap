@@ -32,6 +32,8 @@ def check(line):
         problems.append(f"length {len(line)} outside 1..{LIMIT}")
     if "intervention" not in line:
         problems.append("the turn is missing")
+    if not line.endswith("I wasn't invited."):
+        problems.append("the punchline must land last")
     return problems
 
 
